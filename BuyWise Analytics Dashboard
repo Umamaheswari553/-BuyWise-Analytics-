@@ -1,0 +1,32 @@
+🚀 BuyWise Analytics Dashboard
+📊 Project Overview
+
+This project analyzes customer shopping behavior to generate actionable business insights using Power BI.
+
+📁 Dataset
+
+* 500+ customer records
+* Includes demographics, purchase behavior, and subscription data
+
+💡 Key Business Questions
+
+* Who drives the most revenue?
+* Do discounts increase spending?
+* Which categories perform best?
+
+🔍 Key Insights
+
+* Loyal customers contribute the highest revenue
+* Clothing category contributes ~45% of total revenue
+* Discounts have minimal impact on spending
+* Subscription model needs improvement
+
+🛠 Tools Used
+
+* Python
+* PostgreSQL
+* Power BI
+🚀 How to Use
+1. Download the dataset
+2. Open `.pbix` file in Power BI
+3. Explore insights.
